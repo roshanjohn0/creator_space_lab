@@ -1,0 +1,11 @@
+Date,Category,Amount,Type,Payment_Mode
+2025-01-01,Salary,50000,Income,Bank
+2025-01-02,Food,250,Expense,UPI
+2025-01-03,Transport,150,Expense,Cash
+2025-01-04,Shopping,1200,Expense,Card
+2025-01-05,Bills,2000,Expense,UPI
+2025-01-06,Entertainment,800,Expense,Card
+2025-01-07,Food,350,Expense,Cash
+2025-01-08,Salary,50000,Income,Bank
+2025-01-09,Medical,600,Expense,UPI
+2025-01-10,Travel,2500,Expense,Card
